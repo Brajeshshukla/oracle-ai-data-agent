@@ -5,3 +5,7 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 .coverage
+node_modules/
+**/node_modules/
+dist/
+**/dist/
